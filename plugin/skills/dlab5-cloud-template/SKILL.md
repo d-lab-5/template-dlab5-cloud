@@ -431,6 +431,14 @@ These will bite. Each is load-bearing and each has cost someone time.
   button, so it never covers it. The rail's **Help on hover** switch turns it
   off for experienced users; it is on by default and stored per browser
   (`app-help`).
+- **Every subscreen has a way back.** A page opened from another (a unit's
+  card from the stock, a box from its shelf), a panel and a dialog each show
+  a **Back** or **Cancel** where the eye starts: top left on a page, beside
+  the main button in a form or dialog. On a page, Back goes to where the
+  person came from (`history.back()` when they came from this site), else to
+  its parent (the unit's article, the box's shelf), so a page opened from a
+  scanned QR still has one. Never leave the browser's own back as the only
+  way out: on a phone it is often hidden.
 - Texts go into `packages/i18n` (English first, then German and French); the
   i18n test fails when a key or placeholder is missing.
 - Compute in `packages/core`, render in `packages/site`. Anything in core is
